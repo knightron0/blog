@@ -263,7 +263,9 @@ input[type='email'] {
   text-wrap: balance;
 }
 a:not(#nav a):not(#posts a):not(.author-link) {
-  @apply underline decoration-dashed underline-offset-2 decoration-1 cursor-pointer transition-all duration-500 ease-out;
+  @apply underline decoration-solid underline-offset-2 decoration-[1.5px] cursor-pointer transition-all duration-500 ease-out;
+  text-decoration-color: #a39b94;
+  text-decoration-skip-ink: none;
 }
 
 a:not(#nav a):not(#posts a):not(.anchor):hover {
