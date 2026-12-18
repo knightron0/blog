@@ -7,6 +7,13 @@ import Footer from './components/footer'
 import { IBM_Plex_Sans } from 'next/font/google'
 import { baseUrl } from './sitemap'
 
+const shareImage = {
+  url: '/og',
+  width: 1200,
+  height: 630,
+  alt: 'Sarthak Mangla — blue and gold brushstrokes evoke light reflected on water',
+}
+
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
@@ -28,6 +35,11 @@ export const metadata: Metadata = {
     siteName: 'Sarthak Mangla',
     locale: 'en_US',
     type: 'website',
+    images: [shareImage],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: [shareImage],
   },
   robots: {
     index: true,

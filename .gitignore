@@ -38,3 +38,6 @@ next-env.d.ts
 
 # full-res photo originals (web versions are generated into public/photos)
 /photos-originals/
+
+# Local Open Graph preview exports
+/og-previews/
