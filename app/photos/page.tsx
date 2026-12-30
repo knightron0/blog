@@ -18,7 +18,7 @@ const cormorantGaramond = Cormorant_Garamond({
 // Photos not listed here get appended at the end in rows of 3.
 const LAYOUT = [
   ['tahoe5', 'sf3', 'tahoe2'],
-  ['monterey1', 'mussoorie7', 'costarica6'],
+  ['monterey1', 'mussoorie2', 'costarica6'],
   ['pofa3', 'mussoorie10'],
   ['mussoorie6', 'mussoorie4'],
   ['mussoorie5', 'costarica4', 'pofa2'],
